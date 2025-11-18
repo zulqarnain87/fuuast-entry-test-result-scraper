@@ -1,0 +1,15 @@
+How to run
+
+Open Command Prompt in fuuast_scraper folder:
+
+cd "C:\Users\Zulqarnain\Desktop\fuuast_scraper"
+
+
+Install dependencies manually:
+
+python -m pip install flask requests beautifulsoup4 flask-cors
+
+
+Run the server:
+
+python server.py
